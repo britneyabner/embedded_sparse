@@ -72,10 +72,52 @@ include CMakeFiles/main_test.dir/flags.make
 CMakeFiles/main_test.dir/codegen:
 .PHONY : CMakeFiles/main_test.dir/codegen
 
+CMakeFiles/main_test.dir/src/es_add.c.o: CMakeFiles/main_test.dir/flags.make
+CMakeFiles/main_test.dir/src/es_add.c.o: /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_add.c
+CMakeFiles/main_test.dir/src/es_add.c.o: CMakeFiles/main_test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/main_test.dir/src/es_add.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/main_test.dir/src/es_add.c.o -MF CMakeFiles/main_test.dir/src/es_add.c.o.d -o CMakeFiles/main_test.dir/src/es_add.c.o -c /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_add.c
+
+CMakeFiles/main_test.dir/src/es_add.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/main_test.dir/src/es_add.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_add.c > CMakeFiles/main_test.dir/src/es_add.c.i
+
+CMakeFiles/main_test.dir/src/es_add.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/main_test.dir/src/es_add.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_add.c -o CMakeFiles/main_test.dir/src/es_add.c.s
+
+CMakeFiles/main_test.dir/src/es_cumsum.c.o: CMakeFiles/main_test.dir/flags.make
+CMakeFiles/main_test.dir/src/es_cumsum.c.o: /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_cumsum.c
+CMakeFiles/main_test.dir/src/es_cumsum.c.o: CMakeFiles/main_test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/main_test.dir/src/es_cumsum.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/main_test.dir/src/es_cumsum.c.o -MF CMakeFiles/main_test.dir/src/es_cumsum.c.o.d -o CMakeFiles/main_test.dir/src/es_cumsum.c.o -c /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_cumsum.c
+
+CMakeFiles/main_test.dir/src/es_cumsum.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/main_test.dir/src/es_cumsum.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_cumsum.c > CMakeFiles/main_test.dir/src/es_cumsum.c.i
+
+CMakeFiles/main_test.dir/src/es_cumsum.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/main_test.dir/src/es_cumsum.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_cumsum.c -o CMakeFiles/main_test.dir/src/es_cumsum.c.s
+
+CMakeFiles/main_test.dir/src/es_gaxpy.c.o: CMakeFiles/main_test.dir/flags.make
+CMakeFiles/main_test.dir/src/es_gaxpy.c.o: /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_gaxpy.c
+CMakeFiles/main_test.dir/src/es_gaxpy.c.o: CMakeFiles/main_test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/main_test.dir/src/es_gaxpy.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/main_test.dir/src/es_gaxpy.c.o -MF CMakeFiles/main_test.dir/src/es_gaxpy.c.o.d -o CMakeFiles/main_test.dir/src/es_gaxpy.c.o -c /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_gaxpy.c
+
+CMakeFiles/main_test.dir/src/es_gaxpy.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/main_test.dir/src/es_gaxpy.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_gaxpy.c > CMakeFiles/main_test.dir/src/es_gaxpy.c.i
+
+CMakeFiles/main_test.dir/src/es_gaxpy.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/main_test.dir/src/es_gaxpy.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_gaxpy.c -o CMakeFiles/main_test.dir/src/es_gaxpy.c.s
+
 CMakeFiles/main_test.dir/src/es_scatter.c.o: CMakeFiles/main_test.dir/flags.make
 CMakeFiles/main_test.dir/src/es_scatter.c.o: /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_scatter.c
 CMakeFiles/main_test.dir/src/es_scatter.c.o: CMakeFiles/main_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/main_test.dir/src/es_scatter.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/main_test.dir/src/es_scatter.c.o"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/main_test.dir/src/es_scatter.c.o -MF CMakeFiles/main_test.dir/src/es_scatter.c.o.d -o CMakeFiles/main_test.dir/src/es_scatter.c.o -c /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_scatter.c
 
 CMakeFiles/main_test.dir/src/es_scatter.c.i: cmake_force
@@ -86,10 +128,24 @@ CMakeFiles/main_test.dir/src/es_scatter.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/main_test.dir/src/es_scatter.c.s"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_scatter.c -o CMakeFiles/main_test.dir/src/es_scatter.c.s
 
+CMakeFiles/main_test.dir/src/es_transpose.c.o: CMakeFiles/main_test.dir/flags.make
+CMakeFiles/main_test.dir/src/es_transpose.c.o: /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_transpose.c
+CMakeFiles/main_test.dir/src/es_transpose.c.o: CMakeFiles/main_test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/main_test.dir/src/es_transpose.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/main_test.dir/src/es_transpose.c.o -MF CMakeFiles/main_test.dir/src/es_transpose.c.o.d -o CMakeFiles/main_test.dir/src/es_transpose.c.o -c /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_transpose.c
+
+CMakeFiles/main_test.dir/src/es_transpose.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/main_test.dir/src/es_transpose.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_transpose.c > CMakeFiles/main_test.dir/src/es_transpose.c.i
+
+CMakeFiles/main_test.dir/src/es_transpose.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/main_test.dir/src/es_transpose.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/src/es_transpose.c -o CMakeFiles/main_test.dir/src/es_transpose.c.s
+
 CMakeFiles/main_test.dir/test/test.c.o: CMakeFiles/main_test.dir/flags.make
 CMakeFiles/main_test.dir/test/test.c.o: /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/test/test.c
 CMakeFiles/main_test.dir/test/test.c.o: CMakeFiles/main_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/main_test.dir/test/test.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/main_test.dir/test/test.c.o"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/main_test.dir/test/test.c.o -MF CMakeFiles/main_test.dir/test/test.c.o.d -o CMakeFiles/main_test.dir/test/test.c.o -c /home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/test/test.c
 
 CMakeFiles/main_test.dir/test/test.c.i: cmake_force
@@ -102,18 +158,26 @@ CMakeFiles/main_test.dir/test/test.c.s: cmake_force
 
 # Object files for target main_test
 main_test_OBJECTS = \
+"CMakeFiles/main_test.dir/src/es_add.c.o" \
+"CMakeFiles/main_test.dir/src/es_cumsum.c.o" \
+"CMakeFiles/main_test.dir/src/es_gaxpy.c.o" \
 "CMakeFiles/main_test.dir/src/es_scatter.c.o" \
+"CMakeFiles/main_test.dir/src/es_transpose.c.o" \
 "CMakeFiles/main_test.dir/test/test.c.o"
 
 # External object files for target main_test
 main_test_EXTERNAL_OBJECTS =
 
+main_test: CMakeFiles/main_test.dir/src/es_add.c.o
+main_test: CMakeFiles/main_test.dir/src/es_cumsum.c.o
+main_test: CMakeFiles/main_test.dir/src/es_gaxpy.c.o
 main_test: CMakeFiles/main_test.dir/src/es_scatter.c.o
+main_test: CMakeFiles/main_test.dir/src/es_transpose.c.o
 main_test: CMakeFiles/main_test.dir/test/test.c.o
 main_test: CMakeFiles/main_test.dir/build.make
 main_test: CMakeFiles/main_test.dir/compiler_depend.ts
 main_test: CMakeFiles/main_test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking C executable main_test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking C executable main_test"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/main_test.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -2,7 +2,11 @@ main_test: \
   /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o \
   /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o \
   /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o \
+  CMakeFiles/main_test.dir/src/es_add.c.o \
+  CMakeFiles/main_test.dir/src/es_cumsum.c.o \
+  CMakeFiles/main_test.dir/src/es_gaxpy.c.o \
   CMakeFiles/main_test.dir/src/es_scatter.c.o \
+  CMakeFiles/main_test.dir/src/es_transpose.c.o \
   CMakeFiles/main_test.dir/test/test.c.o \
   /usr/lib/gcc/x86_64-redhat-linux/16/libgcc.a \
   /usr/lib/gcc/x86_64-redhat-linux/16/libgcc_s_asneeded.so \
@@ -45,7 +49,15 @@ main_test: \
 
 /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o:
 
+CMakeFiles/main_test.dir/src/es_add.c.o:
+
+CMakeFiles/main_test.dir/src/es_cumsum.c.o:
+
+CMakeFiles/main_test.dir/src/es_gaxpy.c.o:
+
 CMakeFiles/main_test.dir/src/es_scatter.c.o:
+
+CMakeFiles/main_test.dir/src/es_transpose.c.o:
 
 CMakeFiles/main_test.dir/test/test.c.o:
 

@@ -1,13 +1,14 @@
 #include "es_scatter.h"
+
 #include "es_types.h"
 #include "es_utils.h"
-#include <stddef.h>
 
 es_status_t es_scatter_csr(
     es_scatter_csr_ctx_t *ctx,
     const es_csr_t *A,
     es_index_t row,
-    es_float_t beta)
+    es_float_t beta,
+    es_int_t mark)
 {
     es_csr_t *C = ctx->C;
 
@@ -24,9 +25,9 @@ es_status_t es_scatter_csr(
     for(es_index_t p = Ap[row]; p < Ap[row+1]; p++)
     {
         es_index_t j = Aj[p];
-        if(ctx->marks[j] < ctx->mark)
+        if(ctx->marks[j] < mark)
         {
-            ctx->marks[j] = ctx->mark;
+            ctx->marks[j] = mark;
             Cj[ctx->nz++] = j;
             ctx->data[j] = beta * Ax[j];
         }
@@ -43,7 +44,8 @@ es_status_t es_scatter_csc(
     es_scatter_csc_ctx_t *ctx,
     const es_csc_t *A,
     es_index_t col,
-    es_float_t beta)
+    es_float_t beta,
+    es_int_t mark)
 {
     es_csc_t *C = ctx->C;
 
@@ -60,9 +62,9 @@ es_status_t es_scatter_csc(
     for(es_index_t p = Ap[col]; p < Ap[col+1]; p++)
     {
         es_index_t i = Ai[p];
-        if(ctx->marks[i] < ctx->mark)
+        if(ctx->marks[i] < mark)
         {
-            ctx->marks[i] = ctx->mark;
+            ctx->marks[i] = mark;
             Ci[ctx->nz++] = i;
             ctx->data[i] = beta * Ax[p];
         }

@@ -22,5 +22,4 @@ CMakeFiles/main_test.dir/src/es_scatter.c.o: \
  /usr/include/bits/fp-logb.h /usr/include/bits/fp-fast.h \
  /usr/include/bits/mathcalls-macros.h \
  /usr/include/bits/mathcalls-helper-functions.h \
- /usr/include/bits/mathcalls.h \
- /usr/lib/gcc/x86_64-redhat-linux/16/include/stddef.h
+ /usr/include/bits/mathcalls.h

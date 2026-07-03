@@ -129,6 +129,78 @@ main_test/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/build
 .PHONY : main_test/fast
 
+src/es_add.o: src/es_add.c.o
+.PHONY : src/es_add.o
+
+# target to build an object file
+src/es_add.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_add.c.o
+.PHONY : src/es_add.c.o
+
+src/es_add.i: src/es_add.c.i
+.PHONY : src/es_add.i
+
+# target to preprocess a source file
+src/es_add.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_add.c.i
+.PHONY : src/es_add.c.i
+
+src/es_add.s: src/es_add.c.s
+.PHONY : src/es_add.s
+
+# target to generate assembly for a file
+src/es_add.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_add.c.s
+.PHONY : src/es_add.c.s
+
+src/es_cumsum.o: src/es_cumsum.c.o
+.PHONY : src/es_cumsum.o
+
+# target to build an object file
+src/es_cumsum.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_cumsum.c.o
+.PHONY : src/es_cumsum.c.o
+
+src/es_cumsum.i: src/es_cumsum.c.i
+.PHONY : src/es_cumsum.i
+
+# target to preprocess a source file
+src/es_cumsum.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_cumsum.c.i
+.PHONY : src/es_cumsum.c.i
+
+src/es_cumsum.s: src/es_cumsum.c.s
+.PHONY : src/es_cumsum.s
+
+# target to generate assembly for a file
+src/es_cumsum.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_cumsum.c.s
+.PHONY : src/es_cumsum.c.s
+
+src/es_gaxpy.o: src/es_gaxpy.c.o
+.PHONY : src/es_gaxpy.o
+
+# target to build an object file
+src/es_gaxpy.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_gaxpy.c.o
+.PHONY : src/es_gaxpy.c.o
+
+src/es_gaxpy.i: src/es_gaxpy.c.i
+.PHONY : src/es_gaxpy.i
+
+# target to preprocess a source file
+src/es_gaxpy.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_gaxpy.c.i
+.PHONY : src/es_gaxpy.c.i
+
+src/es_gaxpy.s: src/es_gaxpy.c.s
+.PHONY : src/es_gaxpy.s
+
+# target to generate assembly for a file
+src/es_gaxpy.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_gaxpy.c.s
+.PHONY : src/es_gaxpy.c.s
+
 src/es_scatter.o: src/es_scatter.c.o
 .PHONY : src/es_scatter.o
 
@@ -152,6 +224,30 @@ src/es_scatter.s: src/es_scatter.c.s
 src/es_scatter.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_scatter.c.s
 .PHONY : src/es_scatter.c.s
+
+src/es_transpose.o: src/es_transpose.c.o
+.PHONY : src/es_transpose.o
+
+# target to build an object file
+src/es_transpose.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_transpose.c.o
+.PHONY : src/es_transpose.c.o
+
+src/es_transpose.i: src/es_transpose.c.i
+.PHONY : src/es_transpose.i
+
+# target to preprocess a source file
+src/es_transpose.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_transpose.c.i
+.PHONY : src/es_transpose.c.i
+
+src/es_transpose.s: src/es_transpose.c.s
+.PHONY : src/es_transpose.s
+
+# target to generate assembly for a file
+src/es_transpose.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main_test.dir/build.make CMakeFiles/main_test.dir/src/es_transpose.c.s
+.PHONY : src/es_transpose.c.s
 
 test/test.o: test/test.c.o
 .PHONY : test/test.o
@@ -186,9 +282,21 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... main_test"
+	@echo "... src/es_add.o"
+	@echo "... src/es_add.i"
+	@echo "... src/es_add.s"
+	@echo "... src/es_cumsum.o"
+	@echo "... src/es_cumsum.i"
+	@echo "... src/es_cumsum.s"
+	@echo "... src/es_gaxpy.o"
+	@echo "... src/es_gaxpy.i"
+	@echo "... src/es_gaxpy.s"
 	@echo "... src/es_scatter.o"
 	@echo "... src/es_scatter.i"
 	@echo "... src/es_scatter.s"
+	@echo "... src/es_transpose.o"
+	@echo "... src/es_transpose.i"
+	@echo "... src/es_transpose.s"
 	@echo "... test/test.o"
 	@echo "... test/test.i"
 	@echo "... test/test.s"
