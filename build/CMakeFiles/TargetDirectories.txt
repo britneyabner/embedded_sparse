@@ -1,3 +1,0 @@
-/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles/main_test.dir
-/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles/edit_cache.dir
-/home/britneyabner/Dropbox/Projects/embedded_sparse/es_sparse/build/CMakeFiles/rebuild_cache.dir
